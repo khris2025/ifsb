@@ -1,0 +1,23 @@
+
+.cvx-mc-wrap {
+  width: 100%;
+  overflow: hidden;
+}
+.cvx-mc-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  will-change: opacity, transform;
+}
+.cvx-mc-svg.cvx-mc-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+.cvx-mc-svg rect,
+.cvx-mc-svg path {
+  filter: drop-shadow(0 10px 20px rgba(30, 30, 30, 0.07)) drop-shadow(0 2px 5px rgba(30, 30, 30, 0.05));
+}

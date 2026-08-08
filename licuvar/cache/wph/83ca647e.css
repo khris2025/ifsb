@@ -1,0 +1,8 @@
+
+#get_crystal {
+		min-height: 600px;
+	}
+#CybotCookiebotDialog .CybotCookiebotDialogBodyLevelButtonSlider {
+        background-color: #d6d6d6 !important;
+    }
+#CybotCookiebotDialog input:checked + .CybotCookiebotDialogBodyLevelButtonSlider { background-color: #000000 !important; }

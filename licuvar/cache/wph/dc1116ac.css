@@ -1,0 +1,129 @@
+
+.elementor-kit-34244{--e-global-color-primary:#19191A;--e-global-color-secondary:#4C5B76;--e-global-color-text:#19191A;--e-global-color-accent:#FFFD53;--e-global-color-f1d15af:#FFFFFF;--e-global-typography-primary-font-family:"Aeonik";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Aeonik";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Aeonik";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Aeonik";--e-global-typography-accent-font-weight:500;background-color:#F9FAFB;color:#4C5B76;}.elementor-kit-34244 button,.elementor-kit-34244 input[type="button"],.elementor-kit-34244 input[type="submit"],.elementor-kit-34244 .elementor-button{background-color:var( --e-global-color-accent );font-size:18px;font-weight:400;line-height:22px;color:#19191A;border-radius:8px 8px 8px 8px;padding:14px 22px 14px 22px;}.elementor-kit-34244 e-page-transition{background-color:#FFBC7D;}.elementor-kit-34244 h1{color:#000000;font-weight:500;}.elementor-kit-34244 h2{color:#000000;}.elementor-kit-34244 h3{color:#000000;}.elementor-kit-34244 h4{color:#000000;}.elementor-kit-34244 h5{color:#000000;}.elementor-kit-34244 h6{color:#000000;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1360px;}.e-con{--container-max-width:1360px;}{}h1.entry-title{display:var(--page-title-display);}@media(min-width:1920px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1360px;}.e-con{--container-max-width:1360px;}}@media(max-width:1919px){.elementor-kit-34244 button,.elementor-kit-34244 input[type="button"],.elementor-kit-34244 input[type="submit"],.elementor-kit-34244 .elementor-button{font-size:18px;padding:14px 22px 14px 22px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1360px;}.e-con{--container-max-width:1360px;}}@media(max-width:1439px){.elementor-kit-34244 button,.elementor-kit-34244 input[type="button"],.elementor-kit-34244 input[type="submit"],.elementor-kit-34244 .elementor-button{font-size:16px;padding:12px 18px 12px 18px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1120px;}.e-con{--container-max-width:1120px;}}@media(max-width:1025px){.elementor-kit-34244 h1{font-size:52px;}.elementor-kit-34244 h2{font-size:44px;line-height:48.4px;}.elementor-kit-34244 h3{font-size:40px;line-height:44px;}.elementor-kit-34244 h4{font-size:32px;line-height:35.2px;}.elementor-kit-34244 h5{font-size:24px;line-height:28.8px;}.elementor-kit-34244 h6{font-size:20px;line-height:24px;}.elementor-kit-34244 button,.elementor-kit-34244 input[type="button"],.elementor-kit-34244 input[type="submit"],.elementor-kit-34244 .elementor-button{padding:10px 16px 10px 16px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:680px;}.e-con{--container-max-width:680px;}}@media(max-width:769px){.elementor-kit-34244 button,.elementor-kit-34244 input[type="button"],.elementor-kit-34244 input[type="submit"],.elementor-kit-34244 .elementor-button{font-size:14px;padding:10px 14px 10px 14px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:100%;}.e-con{--container-max-width:100%;}}@media(max-width:481px){.elementor-kit-34244 h1{line-height:110%;}.elementor-kit-34244 h2{font-size:44px;line-height:48.4px;}.elementor-kit-34244 h3{font-size:40px;line-height:44px;}.elementor-kit-34244 h4{font-size:32px;line-height:35.2px;}.elementor-kit-34244 h5{font-size:24px;}.elementor-kit-34244 h6{font-size:20px;line-height:24px;}.elementor-kit-34244 button,.elementor-kit-34244 input[type="button"],.elementor-kit-34244 input[type="submit"],.elementor-kit-34244 .elementor-button{font-size:14px;padding:8px 12px 8px 12px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:100%;}.e-con{--container-max-width:100%;}}/* Start custom CSS *//* ===================================
+   Custom Typography System
+   Bootstrap RFS-Style Scaling
+   Scoped to Elementor Header & Footer
+   =================================== */
+
+/* Base heading styles */
+.bg-blog-pattern {
+    margin-top:-20px;
+}
+.elementor-location-header h1, .elementor-location-header .h1,
+.elementor-location-header h2, .elementor-location-header .h2,
+.elementor-location-header h3, .elementor-location-header .h3,
+.elementor-location-header h4, .elementor-location-header .h4,
+.elementor-location-header h5, .elementor-location-header .h5,
+.elementor-location-header h6, .elementor-location-header .h6,
+.elementor-location-footer h1, .elementor-location-footer .h1,
+.elementor-location-footer h2, .elementor-location-footer .h2,
+.elementor-location-footer h3, .elementor-location-footer .h3,
+.elementor-location-footer h4, .elementor-location-footer .h4,
+.elementor-location-footer h5, .elementor-location-footer .h5,
+.elementor-location-footer h6, .elementor-location-footer .h6 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: inherit;
+}
+
+/* H1 - Scales from 32px (375px) to 60px (1440px+) */
+.elementor-location-header h1, .elementor-location-header .h1,
+.elementor-location-footer h1, .elementor-location-footer .h1 {
+  font-size: calc(1.384rem + 2.63vw) !important;
+  line-height: 120% !important;
+}
+@media (min-width: 1440px) {
+  .elementor-location-header h1, .elementor-location-header .h1,
+  .elementor-location-footer h1, .elementor-location-footer .h1 {
+    font-size: 3.75rem !important; /* 60px */
+  }
+}
+
+/* H2 - Scales from 24px (375px) to 48px (1440px+) */
+.elementor-location-header h2, .elementor-location-header .h2,
+.elementor-location-footer h2, .elementor-location-footer .h2 {
+  font-size: calc(0.972rem + 2.25vw) !important;
+  line-height: 120% !important;
+}
+@media (min-width: 1440px) {
+  .elementor-location-header h2, .elementor-location-header .h2,
+  .elementor-location-footer h2, .elementor-location-footer .h2 {
+    font-size: 3rem !important; /* 48px */
+  }
+}
+
+/* H3 - Scales from 20px (375px) to 36px (1440px+) */
+.elementor-location-header h3, .elementor-location-header .h3,
+.elementor-location-footer h3, .elementor-location-footer .h3 {
+  font-size: calc(0.898rem + 1.50vw) !important;
+  line-height: 130% !important;
+}
+@media (min-width: 1440px) {
+  .elementor-location-header h3, .elementor-location-header .h3,
+  .elementor-location-footer h3, .elementor-location-footer .h3 {
+    font-size: 2.25rem !important; /* 36px */
+  }
+}
+
+/* H4 - Scales from 18px (375px) to 28px (1440px+) */
+.elementor-location-header h4, .elementor-location-header .h4,
+.elementor-location-footer h4, .elementor-location-footer .h4 {
+  font-size: calc(0.905rem + 0.94vw) !important;
+  line-height: 130% !important;
+}
+@media (min-width: 1440px) {
+  .elementor-location-header h4, .elementor-location-header .h4,
+  .elementor-location-footer h4, .elementor-location-footer .h4 {
+    font-size: 1.75rem !important; /* 28px */
+  }
+}
+
+/* H5 - Scales from 16px (375px) to 22px (1440px+) */
+.elementor-location-header h5, .elementor-location-header .h5,
+.elementor-location-footer h5, .elementor-location-footer .h5 {
+  font-size: calc(0.868rem + 0.56vw) !important;
+  line-height: 130% !important;
+}
+@media (min-width: 1440px) {
+  .elementor-location-header h5, .elementor-location-header .h5,
+  .elementor-location-footer h5, .elementor-location-footer .h5 {
+    font-size: 1.375rem !important; /* 22px */
+  }
+}
+
+/* H6 - Scales from 14px (375px) to 18px (1440px+) */
+.elementor-location-header h6, .elementor-location-header .h6,
+.elementor-location-footer h6, .elementor-location-footer .h6 {
+  font-size: calc(0.787rem + 0.38vw) !important;
+  line-height: 130% !important;
+}
+@media (min-width: 1440px) {
+  .elementor-location-header h6, .elementor-location-header .h6,
+  .elementor-location-footer h6, .elementor-location-footer .h6 {
+    font-size: 1.125rem !important; /* 18px */
+  }
+}/* End custom CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Aeonik';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('../../../rohirov/2025/05/Aeonik-Regular.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Aeonik';
+	font-style: normal;
+	font-weight: 500;
+	font-display: auto;
+	src: url('../../../rohirov/2025/05/Aeonik-Medium.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Aeonik';
+	font-style: normal;
+	font-weight: 700;
+	font-display: auto;
+	src: url('../../../rohirov/2025/05/Aeonik-Bold.woff2') format('woff2');
+}
+/* End Custom Fonts CSS */

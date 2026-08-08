@@ -1,0 +1,24 @@
+
+@font-face {
+	font-family: 'Aeonik';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('../../../rohirov/2025/05/Aeonik-Regular.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Aeonik';
+	font-style: normal;
+	font-weight: 500;
+	font-display: auto;
+	src: url('../../../rohirov/2025/05/Aeonik-Medium.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Aeonik';
+	font-style: normal;
+	font-weight: 700;
+	font-display: auto;
+	src: url('../../../rohirov/2025/05/Aeonik-Bold.woff2') format('woff2');
+}
+
+/*# sourceURL=elementor-pro-custom-fonts-inline-css */

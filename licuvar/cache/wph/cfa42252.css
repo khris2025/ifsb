@@ -1,0 +1,19 @@
+
+.cvx-ig-wrap {
+  width: 100%;
+  overflow: hidden;
+}
+.cvx-ig-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  will-change: opacity, transform;
+}
+.cvx-ig-svg.cvx-ig-in {
+  opacity: 1;
+  transform: translateY(0);
+}

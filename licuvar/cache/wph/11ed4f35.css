@@ -1,0 +1,9 @@
+
+h2, h3, h4, h5, h6 {
+		font-size: revert !important;
+		line-height: revert !important;
+	}
+span[id^="elementor-toc__heading-anchor-"] {
+    scroll-margin-top: 150px;
+    scroll-snap-margin-top: 150px;
+}

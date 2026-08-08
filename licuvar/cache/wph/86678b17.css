@@ -1,0 +1,6 @@
+
+@media (max-width: 420px) {
+        .footer_subcribe_form {
+            width: revert !important;
+        }
+    }
