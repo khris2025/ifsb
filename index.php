@@ -954,13 +954,12 @@ document.addEventListener('DOMContentLoaded', function () {
             <div class="elementor-element elementor-element-5883d2e0 elementor-laptop-align-left elementor-widget elementor-widget-button" data-id="5883d2e0" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
               <div class="elementor-widget-container">
                 <div class="elementor-button-wrapper">
-                  <a class="elementor-button elementor-button-link elementor-size-sm" href="#get_crystal">
+                  <a class="elementor-button elementor-button-link elementor-size-sm" href="contact-us.php">
                     <span class="elementor-button-content-wrapper">
                       <span class="elementor-button-icon">
                         <i aria-hidden="true" class="crystalicon crystal-iconarrow-right"></i>
                       </span>
-                      <span class="elementor-button-text">Get your free
-                        demo</span>
+                      <span class="elementor-button-text">Contact us</span>
                     </span>
                   </a>
                 </div>
