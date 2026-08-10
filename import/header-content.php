@@ -825,6 +825,10 @@
 
 </div>
 
+<div class="scam-alert-banner"> <div class="scam-alert-inner"> <span class="scam-alert-icon">⚠</span> <span class="scam-alert-text"> <strong>Be alert for scammers impersonating IFSB</strong>, especially those offering scam recovery and recruiting services. </span> </div> </div>
+<style>
+    .scam-alert-banner { width: 100%; background: #FFFD53; color: #19191A; padding: 15px 20px; text-align: center; } .scam-alert-inner { max-width: 1400px; margin: 0 auto; display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 17px; line-height: 1.5; } .scam-alert-icon { color: #19191A; font-size: 20px; line-height: 1; flex-shrink: 0; } .scam-alert-text { color: #19191A; } .scam-alert-text strong { color: #19191A; font-weight: 700; } /* Mobile */ @media (max-width: 767.98px) { .scam-alert-banner { padding: 12px 15px; } .scam-alert-inner { font-size: 14px; gap: 7px; } .scam-alert-icon { font-size: 17px; } }
+</style>
 
 <!-- =========================================================
      BOOTSTRAP JAVASCRIPT

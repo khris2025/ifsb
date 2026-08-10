@@ -1246,7 +1246,7 @@ document.addEventListener('DOMContentLoaded', function () {
           </div>
         </div>
       </div>
-      <div class="elementor-element elementor-element-224b6881 elementor-hidden-mobile elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-laptop elementor-hidden-tablet_extra elementor-hidden-tablet elementor-hidden-mobile_extra e-flex e-con-boxed e-con e-parent" data-id="224b6881" data-element_type="container" data-e-type="container">
+      <!-- <div class="elementor-element elementor-element-224b6881 elementor-hidden-mobile elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-laptop elementor-hidden-tablet_extra elementor-hidden-tablet elementor-hidden-mobile_extra e-flex e-con-boxed e-con e-parent" data-id="224b6881" data-element_type="container" data-e-type="container">
         <div class="e-con-inner">
           <div class="elementor-element elementor-element-53dabd2e e-con-full e-flex e-con e-child" data-id="53dabd2e" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
             <div class="elementor-element elementor-element-32b3003 e-con-full e-flex e-con e-child" data-id="32b3003" data-element_type="container" data-e-type="container">
@@ -1292,7 +1292,7 @@ document.addEventListener('DOMContentLoaded', function () {
             </div>
           </div>
         </div>
-      </div>
+      </div> -->
       <div class="elementor-element elementor-element-800686f elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-laptop elementor-hidden-tablet_extra elementor-hidden-tablet elementor-hidden-mobile_extra e-flex e-con-boxed e-con e-parent" data-id="800686f" data-element_type="container" data-e-type="container">
         <div class="e-con-inner">
           <div class="elementor-element elementor-element-2011fa6 e-con-full e-flex e-con e-child" data-id="2011fa6" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
@@ -1309,7 +1309,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 <div class="e-con-inner">
                   <div class="elementor-element elementor-element-919490d elementor-widget-mobile_extra__width-inherit elementor-widget elementor-widget-image" data-id="919490d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
                     <div class="elementor-widget-container">
-                      <img decoding="async" data-src="https://crystalintelligence.com/rohirov/2025/09/sca.svg" title="sca" alt="sca" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" class="lazyload" />
+                      <!-- <img decoding="async" data-src="https://crystalintelligence.com/rohirov/2025/09/sca.svg" title="sca" alt="sca" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" class="lazyload" /> -->
                     </div>
                   </div>
                 </div>
@@ -1324,7 +1324,7 @@ document.addEventListener('DOMContentLoaded', function () {
               <div class="elementor-element elementor-element-ba288a5 elementor-widget elementor-widget-button" data-id="ba288a5" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
                 <div class="elementor-widget-container">
                   <div class="elementor-button-wrapper">
-                    <a class="elementor-button elementor-button-link elementor-size-sm" href="https://scam-alert.io/" target="_blank" rel="nofollow">
+                    <a class="elementor-button elementor-button-link elementor-size-sm" href="contact-us.php"  rel="nofollow">
                       <span class="elementor-button-content-wrapper">
                         <span class="elementor-button-icon">
                           <i aria-hidden="true" class="crystalicon crystal-iconarrow-right"></i>
