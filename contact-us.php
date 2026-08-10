@@ -432,12 +432,7 @@
 										Interested in our monitoring and compliance solutions? Fill the form or
 										email us.
 									</p>
-									<p>
-										<span style="color: #000000"><a style="color: #000000"
-												href="cdn-cgi/l/email-protection.html#a2d1c3cec7d1e2c1d0dbd1d6c3cecbccd6c7cececbc5c7ccc1c78cc1cdcf"><span
-													class="__cf_email__"
-													data-cfemail="6c1f0d00091f2c0f1e151f180d00050218090000050b09020f09420f0301">support@ifsb-int.com</span></a></span>
-									</p>
+									<p> <a href="mailto:support@ifsb-int.com" style="color: #000000;"> support@ifsb-int.com </a> </p>
 								</div>
 							</div>
 						</div>
@@ -478,10 +473,7 @@
 									Want to become a reseller or referral partner to help you scale or enhance your
 									solution?
 
-									<a
-										href="cdn-cgi/l/email-protection.html#82f2e3f0f6ece7f0f1c2e1f0fbf1f6e3eeebecf6e7eeeeebe5e7ece1e7ace1edef"><span
-											style="color: #000000"><span class="__cf_email__"
-												data-cfemail="e69687949288839495a685949f9592878a8f8892838a8a8f8183888583c885898b">support@ifsb-int.com</span></span></a>
+									<p> <a href="mailto:support@ifsb-int.com" style="color: #000000;"> support@ifsb-int.com </a> </p>
 								</div>
 							</div>
 						</div>
@@ -519,13 +511,7 @@
 								data-id="63212896" data-element_type="widget" data-e-type="widget"
 								data-widget_type="text-editor.default">
 								<div class="elementor-widget-container">
-									<p>
-										For any media enquiries or PR collaborations, please email us and we will
-										get back to you shortly.<br /><a
-											href="cdn-cgi/l/email-protection.html#a0d0c1d2d4cec5d2d3e0c3d2d9d3d4c1ccc9ced4c5ccccc9c7c5cec3c58ec3cfcd"><span
-												style="color: #000000"><span class="__cf_email__"
-													data-cfemail="87f7f5e2f4f4c7e4f5fef4f3e6ebeee9f3e2ebebeee0e2e9e4e2a9e4e8ea">support@ifsb-int.com</span></span></a>
-									</p>
+									<p> <a href="mailto:support@ifsb-int.com" style="color: #000000;"> support@ifsb-int.com </a> </p>
 								</div>
 							</div>
 						</div>
@@ -634,11 +620,7 @@
 									<span class="text-white text-sm">Malaysia</span>
 								</div>
 								<div class="mt-2">
-									<p class="text-gray-300 text-xs">
-										email us at
-										<a href="cdn-cgi/l/email-protection.html" class="__cf_email__"
-											data-cfemail="4635272a23350625343f3532272a2f2832232a2a2f21232825236825292b">support@ifsb-int.com</a>
-									</p>
+									<p> <a href="mailto:support@ifsb-int.com" style="color: #000000;"> support@ifsb-int.com </a> </p>
 								</div>
 							</div>
 						</div>
